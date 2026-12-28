@@ -1,0 +1,115 @@
+/* ==========================================================================
+   DESIGN TOKENS — Éditorial Papier & Encre
+   Direction : Monographie / Print contemporain, chaleureux et structuré.
+   ========================================================================== */
+
+:root {
+  /* Surfaces papier */
+  --paper: #f6f1e7;
+  --paper-card: #fcf9f3;
+  --paper-muted: #ebe3d3;
+  --paper-deep: #e2d7c2;
+
+  /* Encres & contrastes (WCAG AA/AAA) */
+  --ink: #171512;
+  --ink-soft: #3a352e;
+  --ink-muted: #5d554a;
+  --ink-faint: #756b5e;
+
+  /* Filets & bordures éditoriales */
+  --rule: #d5cab6;
+  --rule-strong: #171512;
+
+  /* Accent signature (Encre Vermillon / Terre Cuite) */
+  --accent: #b83b1d;
+  --accent-hover: #962d14;
+  --accent-soft: #f3e0d8;
+  --accent-ink: #fcf9f3;
+
+  /* États */
+  --state-ok: #1f5c35;
+  --state-ok-bg: #e4f0e7;
+  --state-warn: #8a5600;
+  --state-warn-bg: #f6ead2;
+  --state-err: #a8201a;
+  --state-err-bg: #fae6e5;
+
+  /* Teintes officielles BUT Informatique (adaptées en nuances print) */
+  --but-admin-accent: #8c5e00;
+  --but-admin-bar: #d49b1a;
+  --but-admin-bg: #f7eed6;
+  --but-admin-border: #dec687;
+
+  --but-gerer-accent: #22592c;
+  --but-gerer-bar: #579641;
+  --but-gerer-bg: #e5f0e2;
+  --but-gerer-border: #accba4;
+
+  --but-conduire-accent: #183d73;
+  --but-conduire-bar: #285ba3;
+  --but-conduire-bg: #e3ebf6;
+  --but-conduire-border: #a9c0e0;
+
+  /* Typographie */
+  --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Échelle fluide */
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-base: 1.02rem;
+  --text-lg: 1.18rem;
+  --text-xl: clamp(1.35rem, 1.15rem + 0.8vw, 1.7rem);
+  --text-2xl: clamp(1.8rem, 1.45rem + 1.5vw, 2.55rem);
+  --text-3xl: clamp(2.4rem, 1.8rem + 2.6vw, 4.1rem);
+
+  /* Rythme & largeur */
+  --container: 76rem;
+  --container-narrow: 56rem;
+  --gutter: clamp(1.25rem, 3vw, 2.5rem);
+  --section-space: clamp(3.5rem, 7vw, 6.25rem);
+
+  /* Rayons sobres (esprit papier / éditorial, pas pilules excessives) */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Ombres papier discrètes */
+  --shadow-paper: 0 1px 0 rgba(23, 21, 18, 0.08), 0 10px 30px -18px rgba(23, 21, 18, 0.22);
+  --shadow-offset: 6px 6px 0 var(--ink);
+  --shadow-offset-sm: 4px 4px 0 var(--ink);
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 160ms;
+  --dur-base: 260ms;
+}
+
+/* Transitions inter-pages MPA natives (Modern Web Guidance) */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: 220ms var(--ease-out) both page-fade-out;
+  }
+
+  ::view-transition-new(root) {
+    animation: 280ms var(--ease-out) both page-fade-in;
+  }
+
+  @keyframes page-fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+
+  @keyframes page-fade-in {
+    from {
+      opacity: 0;
+      translate: 0 8px;
+    }
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio d'apprentissage BUT 2 Informatique — Parcours RACDV : argumentation réflexive et traces sur les 3 compétences Niveau 2 (Administrer, Gérer, Conduire).">
+  <title>Portfolio d'apprentissage | Portfolio BUT 2 Informatique</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23171512'/%3E%3Crect x='4' y='4' width='24' height='24' rx='2' fill='none' stroke='%23f6f1e7' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23b83b1d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,40,400..700;1,9..144,40,400..600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body id="top" data-root="./" data-page="apprentissage">
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane">
+          <a href="index.html">Accueil</a>
+          <span class="breadcrumb-sep" aria-hidden="true">/</span>
+          <span aria-current="page">Portfolio d'apprentissage</span>
+        </nav>
+
+        <span class="eyebrow">Évaluation Semestre 4 · Parcours RACDV</span>
+        <h1 id="contenu-principal" tabindex="-1">Portfolio d'apprentissage</h1>
+        <p class="section-lead">
+          Démarche réflexive sur les <strong>3 compétences du BUT Informatique qui s'arrêtent au Niveau 2</strong>
+          dans le parcours <strong>RACDV</strong> : <em>Administrer</em>, <em>Gérer</em> et <em>Conduire</em>.
+          Chaque composante essentielle (CE) et apprentissage critique (AC) est analysé à l'appui de traces issues de mes SAÉ et projets.
+        </p>
+        <div id="learning-intro-note" style="margin-top: 0.4rem;"></div>
+      </div>
+    </section>
+
+    <!-- VUE D'ENSEMBLE DU PARCOURS RACDV (Slide 14) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="section-index">Référentiel BUT · Parcours RACDV</span>
+            <h2>Positionnement des 6 compétences</h2>
+          </div>
+          <p class="mono muted" style="font-size: 0.78rem;">Clique sur une compétence Niveau 2 pour y accéder</p>
+        </div>
+
+        <div id="racdv-matrix" class="racdv-matrix"></div>
+
+        <div class="progress-strip">
+          <div>
+            <span class="dossier-label">Avancement de la rédaction</span>
+            <p id="progress-text" class="mono" style="font-size: 0.9rem; font-weight: 600;"></p>
+          </div>
+          <div class="progress-bar-track" aria-hidden="true">
+            <div id="progress-bar-fill" class="progress-bar-fill"></div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+            <a class="btn btn-sm" href="#comp-administrer">C3 · Administrer</a>
+            <a class="btn btn-sm" href="#comp-gerer">C4 · Gérer</a>
+            <a class="btn btn-sm" href="#comp-conduire">C5 · Conduire</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DÉTAIL DES 3 COMPÉTENCES NIVEAU 2 (Slides 18, 19 & 20) -->
+    <section class="section section-ruled" aria-label="Justifications par compétence">
+      <div class="container" id="competences-root"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/apprentissage.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+# Ne pas publier les slides du cours, le guide local ni la config IDE sur GitHub Pages
+Portfolio BUT 2.pdf
+GUIDE-REMPLISSAGE.md
+.idea/
+.DS_Store
+Thumbs.db
+*.log

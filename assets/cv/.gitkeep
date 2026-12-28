@@ -1,0 +1,2 @@
+# Dépose ici ton CV à jour au format PDF (ex. CV_Prenom_Nom.pdf),
+# puis renseigne `profile.cvPath: "assets/cv/CV_Prenom_Nom.pdf"` dans js/portfolio-data.js.

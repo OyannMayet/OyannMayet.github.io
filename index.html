@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio personnel et réflexif — BUT Informatique Parcours RACDV (IUT Montpellier-Sète) : présentation, parcours, réalisations et portfolio d'apprentissage.">
+  <title>Accueil | Portfolio BUT 2 Informatique</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23171512'/%3E%3Crect x='4' y='4' width='24' height='24' rx='2' fill='none' stroke='%23f6f1e7' stroke-width='1.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23b83b1d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:ital,opsz,SOFT,wght@0,9..144,40,400..700;1,9..144,40,400..600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body id="top" data-root="./" data-page="home">
+  <header id="site-header" class="site-header"></header>
+
+  <main>
+    <!-- COUVERTURE / HERO ÉDITORIAL -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <span class="eyebrow">Portfolio · BUT 2 Informatique · Parcours RACDV</span>
+          <h1 id="contenu-principal" tabindex="-1" class="hero-title">
+            <span id="hero-title">Oyann Mayet</span>
+          </h1>
+          <div id="hero-intro" class="hero-intro"></div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="realisations.html">Découvrir mes réalisations →</a>
+            <a class="btn" id="hero-cv-btn" href="#cv">Télécharger mon CV (PDF)</a>
+            <a class="btn" href="contact.html">Me contacter</a>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Fiche signalétique">
+          <div class="dossier-card-head">
+            <span>Dossier · Édition 2026</span>
+            <span>IUT Montpellier</span>
+          </div>
+          <div id="dossier-portrait" class="dossier-portrait"></div>
+          <div id="dossier-meta" class="dossier-meta"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01. PRÉSENTATION DE SOI & PROJET POST-BUT (Slide 6 Étapes 1 & 3) -->
+    <section class="section section-ruled" id="a-propos">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="section-index">01 · Identité &amp; Horizon</span>
+            <h2>Présentation de soi &amp; projet post-BUT</h2>
+          </div>
+          <p class="mono muted" style="font-size: 0.78rem;">Valeurs, personnalité &amp; poursuite de parcours</p>
+        </div>
+
+        <div class="editorial-split editorial-split-ruled">
+          <div>
+            <h3 style="margin-bottom: 1rem;">Qui je suis &amp; mes valeurs</h3>
+            <div id="about-content"></div>
+          </div>
+          <div>
+            <h3 style="margin-bottom: 1rem;">Projet professionnel &amp; après le BUT</h3>
+            <div id="post-but-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. PARCOURS DE FORMATION, EXPÉRIENCES & CV (Slide 6 Étapes 2 & 4) -->
+    <section class="section section-ruled" id="parcours">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="section-index">02 · Trajectoire</span>
+            <h2>Parcours de formation &amp; expériences</h2>
+          </div>
+          <p class="mono muted" style="font-size: 0.78rem;">De l'expérience aux compétences</p>
+        </div>
+
+        <div id="timeline-list" class="timeline"></div>
+
+        <div id="cv" style="scroll-margin-top: 6rem;">
+          <div id="cv-banner" class="cv-banner"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. COMPÉTENCES & BOÎTE À OUTILS -->
+    <section class="section section-ruled" id="competences">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="section-index">03 · Savoir-faire</span>
+            <h2>Compétences techniques &amp; méthodes</h2>
+          </div>
+          <a class="btn btn-sm" href="apprentissage.html">Voir le Portfolio d'apprentissage →</a>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 04. APERÇU DES 3 RÉALISATIONS -->
+    <section class="section section-ruled" id="realisations-apercu">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-header-stack">
+            <span class="section-index">04 · Réalisations sélectionnées</span>
+            <h2>3 projets pour illustrer ma démarche</h2>
+          </div>
+          <a class="btn btn-primary btn-sm" href="realisations.html">Explorer toute la vitrine →</a>
+        </div>
+
+        <div id="projects-teaser-grid" class="projects-teaser-grid"></div>
+      </div>
+    </section>
+
+    <!-- 05. PONT VERS LE PORTFOLIO D'APPRENTISSAGE & CONTACT -->
+    <section class="section section-ruled">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="contact-card">
+            <span class="eyebrow">Évaluation Semestre 4 · RACDV</span>
+            <h3>Portfolio d'apprentissage</h3>
+            <p class="muted">
+              Justification argumentée et preuves associées pour les 3 compétences Niveau 2 du parcours RACDV :
+              <strong>Administrer</strong>, <strong>Gérer</strong> et <strong>Conduire</strong>.
+            </p>
+            <div>
+              <a class="btn btn-primary" href="apprentissage.html">Ouvrir le Portfolio d'apprentissage →</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <span class="eyebrow">Stage, échanges &amp; réseaux</span>
+            <h3>Discutons d'une opportunité</h3>
+            <p class="muted">
+              Retrouve mes coordonnées, mon formulaire de contact direct ainsi que mon profil LinkedIn.
+            </p>
+            <div>
+              <a class="btn btn-accent" href="contact.html">Accéder à la page Contact →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="js/portfolio-data.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
