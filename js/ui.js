@@ -374,7 +374,7 @@ window.PortfolioUI = (() => {
         </div>
 
         <div class="footer-bottom">
-          <span>© ${esc(DATA.config.year)} ${esc(displayName)} · Fait main en HTML, CSS et JS.</span>
+          <span>© ${esc(DATA.config.year)} ${esc(displayName)}</span>
           <a class="back-to-top" href="#top">Haut de page ↑</a>
         </div>
       </div>
